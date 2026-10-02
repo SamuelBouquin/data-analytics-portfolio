@@ -1,0 +1,32 @@
+intake_condition,outcome_type,total_outcomes,pct_of_condition_group
+Injured,Adoption,3660,32.3
+Injured,Transfer,2948,26.0
+Injured,Euthanasia,2734,24.1
+Injured,"Return to Owner",1341,11.8
+Injured,Died,320,2.8
+Injured,Disposal,220,1.9
+Injured,Rto-Adopt,104,0.9
+Injured,Relocate,11,0.1
+Injured,Missing,4,0.0
+Injured,,4,0.0
+Normal,Adoption,87593,51.9
+Normal,Transfer,41374,24.5
+Normal,"Return to Owner",31236,18.5
+Normal,Euthanasia,5628,3.3
+Normal,Rto-Adopt,1573,0.9
+Normal,Died,896,0.5
+Normal,Disposal,422,0.2
+Normal,Missing,88,0.1
+Normal,,45,0.0
+Normal,Relocate,15,0.0
+Normal,Stolen,9,0.0
+Normal,Lost,2,0.0
+Sick,Transfer,2615,32.5
+Sick,Euthanasia,2507,31.1
+Sick,Adoption,1992,24.7
+Sick,"Return to Owner",402,5.0
+Sick,Died,261,3.2
+Sick,Disposal,201,2.5
+Sick,Rto-Adopt,72,0.9
+Sick,,4,0.0
+Sick,Missing,3,0.0

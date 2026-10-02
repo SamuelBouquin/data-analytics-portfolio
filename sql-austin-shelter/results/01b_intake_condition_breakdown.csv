@@ -1,0 +1,21 @@
+intake_condition,total_intakes
+Normal,147141
+Injured,10805
+Sick,7939
+Nursing,3878
+Neonatal,1971
+Medical,614
+Aged,525
+Other,353
+Pregnant,170
+Feral,145
+"Med Attn",87
+Behavior,81
+Unknown,48
+"Med Urgent",21
+Neurologic,13
+Parvo,11
+Space,4
+Agonal,4
+Panleuk,1
+Congenital,1

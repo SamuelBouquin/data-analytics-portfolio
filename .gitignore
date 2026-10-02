@@ -1,0 +1,16 @@
+# Local working files - roadmaps, notes, planning docs
+_working-files/
+
+# Raw data files - too large for GitHub, and each project's
+# data/README.md explains where to download them instead
+**/data/raw/
+*.csv.gz
+
+# Excel and Power BI temp/lock files
+~$*.xlsx
+*.tmp
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

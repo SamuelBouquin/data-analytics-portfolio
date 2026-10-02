@@ -1,0 +1,8 @@
+validation_check,result
+intake_rows,173812
+outcome_rows,173775
+unparsed_intake_dates,0
+unparsed_outcome_dates,0
+unparsed_birth_dates,0
+intake_date_range,"2013-10-01 07:51:00 to 2025-05-04 23:44:00"
+outcome_date_range,"2013-10-01 09:31:00 to 2025-05-05 07:22:00"

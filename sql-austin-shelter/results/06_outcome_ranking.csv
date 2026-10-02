@@ -1,0 +1,48 @@
+animal_type,outcome_type,total_outcomes,outcome_rank
+Bird,Adoption,323,1
+Bird,Transfer,262,2
+Bird,Euthanasia,155,3
+Bird,"Return to Owner",57,4
+Bird,Disposal,34,5
+Bird,Died,33,6
+Bird,Relocate,10,7
+Bird,Missing,1,8
+Bird,,1,8
+Bird,Lost,1,8
+Cat,Adoption,35781,1
+Cat,Transfer,26702,2
+Cat,"Return to Owner",2868,3
+Cat,Euthanasia,2563,4
+Cat,Died,1006,5
+Cat,Rto-Adopt,249,6
+Cat,Disposal,164,7
+Cat,Missing,51,8
+Cat,,9,9
+Cat,Relocate,6,10
+Dog,Adoption,47475,1
+Dog,"Return to Owner",22688,2
+Dog,Transfer,20566,3
+Dog,Euthanasia,2215,4
+Dog,Rto-Adopt,989,5
+Dog,Died,403,6
+Dog,Disposal,96,7
+Dog,Missing,35,8
+Dog,,30,9
+Dog,Stolen,5,10
+Dog,Relocate,2,11
+Dog,Lost,1,12
+Livestock,Adoption,17,1
+Livestock,Transfer,8,2
+Livestock,"Return to Owner",6,3
+Livestock,Euthanasia,2,4
+Livestock,Died,1,5
+Other,Euthanasia,5898,1
+Other,Transfer,1151,2
+Other,Adoption,1002,3
+Other,Disposal,583,4
+Other,Died,229,5
+Other,"Return to Owner",72,6
+Other,Relocate,11,7
+Other,,6,8
+Other,Missing,5,9
+Other,Rto-Adopt,3,10
